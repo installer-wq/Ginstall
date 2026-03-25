@@ -1,0 +1,2 @@
+# Ginstall
+For test purposes
